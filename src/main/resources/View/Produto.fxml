@@ -27,7 +27,8 @@
         <TextField fx:id="campoEstoque" promptText="Digite a quantidade" />
 
         <HBox alignment="CENTER_RIGHT" VBox.vgrow="NEVER">
-            <Button prefHeight="40.0" prefWidth="120.0" style="-fx-background-color: #3C3CE8;" text="Salvar"
+            <Button fx:id="botaoSalvar" prefHeight="40.0" prefWidth="120.0"
+                    style="-fx-background-color: #3C3CE8;" text="Salvar"
                     onAction="#aoSalvar" />
         </HBox>
 
